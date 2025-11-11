@@ -1,0 +1,88 @@
+/* Mengatur font dasar dan latar belakang untuk seluruh halaman */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  margin: 0;
+
+  /* Warna gradasi orange untuk latar belakang */
+  background: linear-gradient(135deg, #ffaf7b, #ff7e5f);
+
+  /* Menggunakan Flexbox untuk menengahkan kartu:
+      - min-height: 100vh -> membuat body setinggi layar
+      - display: flex -> mengaktifkan flexbox
+      - align-items: center -> menengahkan secara vertikal
+      - justify-content: center -> menengahkan secara horizontal
+    */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* * Ini adalah style untuk kartu (card) utama
+ */
+.calculator-card {
+  /* Warna kartu: Putih */
+  background: #ffffff;
+
+  padding: 2.5rem; /* Ruang di dalam kartu */
+  border-radius: 15px; /* Membuat sudut kartu melengkung */
+
+  /* Bayangan (shadow) agar kartu terlihat "mengambang" */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  /* Mengatur lebar maksimum dan lebar default kartu */
+  width: 90%;
+  max-width: 400px;
+
+  /* Memastikan padding tidak menambah lebar elemen */
+  box-sizing: border-box;
+  text-align: center; /* Membuat teks di dalam kartu (seperti h2) jadi di tengah */
+}
+
+/* Style untuk judul di dalam kartu */
+.calculator-card h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Mengelompokkan label dan input */
+.input-group {
+  margin-bottom: 1.5rem; /* Jarak antar grup input */
+  text-align: left; /* Label dan input rata kiri */
+}
+
+.input-group label {
+  display: block; /* Membuat label berada di barisnya sendiri */
+  margin-bottom: 0.5rem; /* Jarak antara label dan input */
+  font-weight: 600;
+  color: #555;
+}
+
+/* Style untuk kotak input */
+.input-group input {
+  width: 100%; /* Input mengisi lebar penuh kartu */
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box; /* Konsistensi ukuran */
+  font-size: 1rem;
+}
+
+/* Style untuk kontainer hasil (TextView) */
+.hasil-container {
+  margin-top: 1.5rem;
+  padding: 1rem;
+
+  /* Menggunakan warna utama (orange) untuk latar belakang hasil */
+  background-color: #fff4e0;
+  border: 1px solid #ffe0b2;
+
+  border-radius: 8px;
+}
+
+/* Style untuk teks hasil */
+.hasil-container h3 {
+  margin: 0;
+  color: #ff6600; /* Warna teks orange tua */
+  font-size: 1.5rem;
+}

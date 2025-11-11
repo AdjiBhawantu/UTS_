@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penjumlahan Interaktif</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator-card">
+      <h2>Kalkulator Sederhana 🧮</h2>
+
+      <div class="input-group">
+        <label for="angka1">Angka Pertama:</label>
+        <input type="number" id="angka1" placeholder="Masukkan angka..." />
+      </div>
+
+      <div class="input-group">
+        <label for="angka2">Angka Kedua:</label>
+        <input type="number" id="angka2" placeholder="Masukkan angka..." />
+      </div>
+
+      <div class="hasil-container">
+        <h3 id="hasil">Hasil: 0</h3>
+      </div>
+    </div>
+
+    <script>
+      const inputAngka1 = document.getElementById("angka1");
+      const inputAngka2 = document.getElementById("angka2");
+      const teksHasil = document.getElementById("hasil");
+
+      function hitungTotal() {
+        const nilai1 = parseFloat(inputAngka1.value) || 0;
+        const nilai2 = parseFloat(inputAngka2.value) || 0;
+        const total = nilai1 + nilai2;
+        teksHasil.textContent = "Hasil: " + total;
+      }
+      inputAngka1.addEventListener("input", hitungTotal);
+      inputAngka2.addEventListener("input", hitungTotal);
+    </script>
+  </body>
+</html>
